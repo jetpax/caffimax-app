@@ -1,0 +1,32 @@
+{
+  "name": "CaffiMax",
+  "short_name": "CaffiMax",
+  "description": "Set up your CaffiMax from your browser: brew, shape profiles, and look back over every shot.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#233242",
+  "theme_color": "#233242",
+  "icons": [
+    {
+      "src": "./media/icon-caffimax-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./media/icon-caffimax-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./media/icon-caffimax-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
